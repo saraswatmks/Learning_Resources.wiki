@@ -12,3 +12,12 @@ To remove noise from a classification problem - use https://mran.revolutionanaly
 
 For text mining: https://mran.revolutionanalytics.com/web/packages/ANLP/vignettes/ANLP_Documentation.html
 
+Deep Learning by Yann LeCunn - https://www.college-de-france.fr/site/en-yann-lecun/course-2015-2016.htm
+http://cilvr.nyu.edu/doku.php?id=deeplearning2015%3Aschedule
+http://www.ipam.ucla.edu/programs/summer-schools/graduate-summer-school-deep-learning-feature-learning/?tab=schedule
+http://videolectures.net/deeplearning2015_montreal/
+
+Numpy Tips and Tricks: http://arogozhnikov.github.io/2015/09/29/NumpyTipsAndTricks1.html
+
+Gradient Boosting Explained: http://arogozhnikov.github.io/2016/06/24/gradient_boosting_explained.html
+
